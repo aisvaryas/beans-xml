@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+
+       <bean id="emp1" class="com.example.demo.Employee">
+        <property name="empid" value= "101" />
+        <property name="empname" value="Ajay"/>
+        <property name="salary" value= "10000" />
+        
+        
+       </bean>
+       <bean id="emp2" class="com.example.demo.Employee">
+        <property name="empid" value= "102" />
+        <property name="empname" value="Jai"/>
+        <property name="salary" value= "20000" />
+        
+        
+       </bean>
+       
+       <bean id="dept1" class="com.example.demo.Department">
+        <property   name="deptid" value="1111" />
+   
+       <property   name="deptname" value="sales" />
+       <property name="empobj" ref="emp1"/>
+
+       </bean>
+       <bean id="res1" class="com.example.demo.Result">
+       <property name="marks" value="85"/>
+       <property name="grade" value="A"/>
+       </bean>
+
+
+       <bean id="s1" class="com.example.demo.Student">
+             <property name="id" value="1"/>
+    <property name="name" value="Ais"/>
+       </bean>
+       <bean id="col1" class="com.example.demo.College">
+    <property name="cid" value="101"/>
+    <property name="cname" value="RIT"/>
+    <property name="s1" ref="stu1"/>
+</bean>
+
+
+</beans>
